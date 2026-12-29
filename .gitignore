@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+*.dat
+*.zip
+/核验/view.png
+/素材/AI娘素材库/*
+!/素材/AI娘素材库/contact-sheet.png
+/素材/music-*.wav
+/素材/参考原片.mp4
